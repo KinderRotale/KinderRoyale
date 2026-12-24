@@ -1,14 +1,15 @@
 # Kinder Royale
 
-**[Download the newest version](https://github.com/KinderRotale/KinderRoyale/releases/latest/download/KinderRoyale.exe)** (Windows 10 or 11, 64 bit, about 208 MB)
+**[Download the newest version](https://github.com/KinderRotale/KinderRoyale/releases/latest/download/KinderRoyale.exe)** (Windows 10 or 11, 64 bit, about 216 MB)
 
-The teachers have sneaked out and the door is locked. Up to twelve kids, one giant kindergarten, and everything that lies around is a toy to fight with. Whoever loses all health sits down and cries. The last one with dry eyes wins.
+The teachers have sneaked out and the door is locked. Up to twelve kids, one giant kindergarten, and chests full of toys to fight with. Whoever loses all health sits down and cries, but until the last bell rings everybody comes back. The last one with dry eyes wins.
 
 ![Kinder Royale](game.jpg)
 
-- 40 toys, 12 surprise toys and 18 stickers with special powers
-- Three maps: Wild Woods, Toy Town, Splash Garden
-- A safe zone that shrinks. Outside of it the Nanny Cams find you, and a teacher carries you away
+- 27 toys, 8 surprise toys and 18 stickers with special powers
+- Three maps: Wild Woods, Toy Town, Splash Garden. Play one, or join two or all three to one big map
+- A safe zone that starts large and shrinks bit by bit. Outside of it the Nanny Cams find you, and a teacher carries you away
+- A paper crown for whoever makes the most trouble, and golden toys for whoever takes it away
 - Alone against bots, or 2 to 12 people in the same network (LAN, Wi-Fi)
 
 ## Start
