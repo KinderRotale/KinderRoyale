@@ -24,10 +24,8 @@ Made with Godot Engine (MIT licence, https://godotengine.org). The list below na
 | assets/toys/backpack.glb | School Bag + Pool Noodle Soup | carogiselle, Duznot | CC BY 4.0 | https://sketchfab.com/3d-models/90accc3d712a4091b0dc2a56ade6dad9 https://sketchfab.com/3d-models/bf8e8c4e99b14d2d9998930d4ea202aa | parts joined, reduced, recoloured, scaled |
 | assets/toys/ballerina.glb | A ballet dancer posing elegantly | enmanolo38 | CC BY 4.0 | https://sketchfab.com/3d-models/d1023f556d884445ab67f3d842c24870 | reduced, recoloured, scaled |
 | assets/toys/balloon.glb | 3D Cartoon Balloons | Skill Artist | CC BY 4.0 | https://sketchfab.com/3d-models/388a97e1eebd463aa202451d44a204b6 | reduced, recoloured, scaled |
-| assets/toys/balloon_bunch.glb | 3D Cartoon Balloons | Skill Artist | CC BY 4.0 | https://sketchfab.com/3d-models/388a97e1eebd463aa202451d44a204b6 | reduced, recoloured, scaled |
 | assets/toys/ballpit_bazooka.glb | Stylized Bazooka By Jungle Jim (220kb) + Pool Noodle Soup | Jungle Jim, Duznot | CC BY 4.0 | https://sketchfab.com/3d-models/08810c2c43ea4f2081bd6c72bbae823e https://sketchfab.com/3d-models/bf8e8c4e99b14d2d9998930d4ea202aa | parts joined, reduced, recoloured, scaled |
 | assets/toys/banana_peel.glb | Banana Peel | House Doctor | CC BY 4.0 | https://sketchfab.com/3d-models/6837ff9043d94451926b22987f3dacde | reduced, recoloured, scaled |
-| assets/toys/band_aid.glb | BAND AID | Rove | CC BY 4.0 | https://sketchfab.com/3d-models/fe21a31728d04e158ddbcde9aa883497 | reduced, recoloured, scaled |
 | assets/toys/baseball_cap.glb | Trucker Hat Red (Toon) + Golden Star | shimtimultimedia, Frid.blend | CC BY 4.0 | https://sketchfab.com/3d-models/ba25f1c2b1c5442c9a5a1710643cede2 https://sketchfab.com/3d-models/2282fb90eadc44d1b0fcfe5a4123ead9 | parts joined, reduced, recoloured, scaled |
 | assets/toys/beanie.glb | Beanie Hat blend + Pool Noodle Soup | 3DMe, Duznot | CC BY 4.0 | https://sketchfab.com/3d-models/e30da3c70495497aa9714f0f2f06b99e https://sketchfab.com/3d-models/bf8e8c4e99b14d2d9998930d4ea202aa | parts joined, reduced, recoloured, scaled |
 | assets/toys/blimp.glb | UNDERPOLY: Free Generic Airship + Golden Star | UNDERPOLY Project, Frid.blend | CC BY 4.0 | https://sketchfab.com/3d-models/4e02f913150b4dbb8aefa40742f4fc33 https://sketchfab.com/3d-models/2282fb90eadc44d1b0fcfe5a4123ead9 | parts joined, reduced, recoloured, scaled |
@@ -44,7 +42,6 @@ Made with Godot Engine (MIT licence, https://godotengine.org). The list below na
 | assets/toys/cowboy_hat.glb | Low Poly Cartoon Cowboy Hat Free + Golden Star | chroma3d, Frid.blend | CC BY 4.0 | https://sketchfab.com/3d-models/a75289462fb743d1b00fed586f101b7c https://sketchfab.com/3d-models/2282fb90eadc44d1b0fcfe5a4123ead9 | parts joined, reduced, recoloured, scaled |
 | assets/toys/crayon.glb | Colorful pastels | assetfactory | Sketchfab Standard | https://sketchfab.com/3d-models/195df9f4c1584324a883ea8956f3bcdc | reduced, recoloured, scaled |
 | assets/toys/crayon_sniper.glb | Stylized Sniper Rifle + Colorful pastels | Blargenswarg, assetfactory | CC BY 4.0 / Sketchfab Standard | https://sketchfab.com/3d-models/770c9fecb9314b74b455064635249a63 https://sketchfab.com/3d-models/195df9f4c1584324a883ea8956f3bcdc | parts joined, reduced, recoloured, scaled |
-| assets/toys/crayon_stub.glb | Colorful pastels | assetfactory | Sketchfab Standard | https://sketchfab.com/3d-models/195df9f4c1584324a883ea8956f3bcdc | reduced, recoloured, scaled |
 | assets/toys/cream_pie.glb | Sweet Zest Lemon Pie + Pool Noodle Soup | Ar3Designer, Duznot | CC BY 4.0 | https://sketchfab.com/3d-models/08a94f5470ee4d719e8f79daefe41615 https://sketchfab.com/3d-models/bf8e8c4e99b14d2d9998930d4ea202aa | parts joined, reduced, recoloured, scaled |
 | assets/toys/cupcake.glb | Chocolate Cupcake | Minimoku | Sketchfab Standard | https://sketchfab.com/3d-models/0fa906f7555e41bcb298d003dc58b8c2 | reduced, recoloured, scaled |
 | assets/toys/dart.glb | Pool Noodle + Toilet Plunger | Cam, sebastiantirado | CC BY 4.0 | https://sketchfab.com/3d-models/177acca78e2a41b1a0fbd20e33c7cb25 https://sketchfab.com/3d-models/af89428e290246bd98c286d359fe432e | parts joined, reduced, recoloured, scaled |
@@ -58,23 +55,15 @@ Made with Godot Engine (MIT licence, https://godotengine.org). The list below na
 | assets/toys/flower_crown.glb | Flower Crown | Moe | CC BY 4.0 | https://sketchfab.com/3d-models/539bbaac9b8f41cf82e83eda742f3a37 | reduced, recoloured, scaled |
 | assets/toys/foam_minigun.glb | Lowpoly Watergun + Pool Noodle | rustard, Cam | CC BY 4.0 | https://sketchfab.com/3d-models/c9eb5afe553a4551b958ce8628ccd4f6 https://sketchfab.com/3d-models/177acca78e2a41b1a0fbd20e33c7cb25 | parts joined, reduced, recoloured, scaled |
 | assets/toys/foam_sword.glb | candy sword | Nuzak | CC BY 4.0 | https://sketchfab.com/3d-models/924dbabe19144738b2b6bd6498f07d09 | reduced, recoloured, scaled |
-| assets/toys/glue_gun.glb | Hot glue gun from Poly by Google | IronEqual | CC BY 4.0 | https://sketchfab.com/3d-models/5ceec13e87774982afe825e7e74a0ce1 | reduced, recoloured, scaled |
 | assets/toys/gold_star.glb | Golden Star | Frid.blend | CC BY 4.0 | https://sketchfab.com/3d-models/2282fb90eadc44d1b0fcfe5a4123ead9 | reduced, recoloured, scaled |
 | assets/toys/headphones.glb | Headphone | giga | CC BY 4.0 | https://sketchfab.com/3d-models/c6278518c51e496a82687982f545ac3a | reduced, recoloured, scaled |
-| assets/toys/jack_in_the_box.glb | Jack-In-The-Box | Tesni Evans | CC BY 4.0 | https://sketchfab.com/3d-models/fc0b76b3381246298c5a75bb79b69c19 | reduced, recoloured, scaled |
 | assets/toys/juice_box.glb | stylized juicebox | Pixie3D | CC BY 4.0 | https://sketchfab.com/3d-models/afd1b035e1de440491143ddb97ba9095 | reduced, recoloured, scaled |
 | assets/toys/jump_rope.glb | Jump rope from Poly by Google | IronEqual | CC BY 4.0 | https://sketchfab.com/3d-models/4584f3bbe15f4aafb103b210a35ee4c6 | reduced, recoloured, scaled |
-| assets/toys/kaleidoscope.glb | Old Spyglass | rynnytry | CC BY 4.0 | https://sketchfab.com/3d-models/5eab6c9792674c3596ddca138a010dfd | reduced, recoloured, scaled |
-| assets/toys/lollipop.glb | Lollipop | Francesca Cepparulo_3D | CC BY 4.0 | https://sketchfab.com/3d-models/158655fd3f77415db3f853a3b6bed622 | reduced, recoloured, scaled |
 | assets/toys/lunchbox.glb | Lunchbox | Citrus | CC BY 4.0 | https://sketchfab.com/3d-models/1c314ad10f6b43d49fddf3ccdd62cac5 | reduced, recoloured, scaled |
 | assets/toys/marble.glb | Vintage Striped Rubber Ball | Crazy0_0Cat | CC BY 4.0 | https://sketchfab.com/3d-models/70b76f46bff1401fbbfe0a4c0f902a8a | reduced, recoloured, scaled |
-| assets/toys/marble_bag.glb | Gold Coin Pouch 3D Asset + Pool Noodle Soup | Nezumizm, Duznot | CC BY 4.0 | https://sketchfab.com/3d-models/bb072372d8d64b068ae6eb15cb609c41 https://sketchfab.com/3d-models/bf8e8c4e99b14d2d9998930d4ea202aa | parts joined, reduced, recoloured, scaled |
-| assets/toys/milk_carton.glb | Milk Carton | Chris | CC BY 4.0 | https://sketchfab.com/3d-models/713643151cce41798f6dfb98bbff09cb | reduced, recoloured, scaled |
 | assets/toys/music_box.glb | Music Box | kyuukonneko | CC BY 4.0 | https://sketchfab.com/3d-models/75562fbb02f44ab7b61b1bfd203af671 | reduced, recoloured, scaled |
 | assets/toys/mystery_present.glb | Cartoon gift boxes | adamaysils | CC BY 4.0 | https://sketchfab.com/3d-models/f838a548939c4317abbec807235bb2ed | reduced, recoloured, scaled |
-| assets/toys/night_light.glb | MOON model + Pool Noodle + Pool Noodle Soup | CookieDough, Cam, Duznot | CC BY 4.0 | https://sketchfab.com/3d-models/c26ae86c07404779a54f3621170714bf https://sketchfab.com/3d-models/177acca78e2a41b1a0fbd20e33c7cb25 https://sketchfab.com/3d-models/bf8e8c4e99b14d2d9998930d4ea202aa | parts joined, reduced, recoloured, scaled |
 | assets/toys/pacifier.glb | Pacifier Obj Model | felixwoof | CC BY 4.0 | https://sketchfab.com/3d-models/21fcf49addd9466ab14091c0c56e397a | reduced, recoloured, scaled |
-| assets/toys/paint_sprayer.glb | Spray Can | mimispring | CC BY 4.0 | https://sketchfab.com/3d-models/3e8882813f7342919eb174873b0ba2f3 | reduced, recoloured, scaled |
 | assets/toys/paper_castle.glb | Princess Castle | Paper-City | CC BY 4.0 | https://sketchfab.com/3d-models/e2bcd0484a6e4139b342afdc0bb5e723 | reduced, recoloured, scaled |
 | assets/toys/paper_crown.glb | King Crown | ipekns | CC BY 4.0 | https://sketchfab.com/3d-models/6ba42a25bbae40b4a790f8a80d0efb5e | reduced, recoloured, scaled |
 | assets/toys/paper_plane.glb | Paper Plane | Crodattilo | CC BY 4.0 | https://sketchfab.com/3d-models/99121fbec2a347639fb2ccad1a66533b | reduced, recoloured, scaled |
@@ -84,8 +73,6 @@ Made with Godot Engine (MIT licence, https://godotengine.org). The list below na
 | assets/toys/pillow_fort.glb | Igloo | marsmicro | CC BY 4.0 | https://sketchfab.com/3d-models/e581c2f769f64515b54ab1d5bc348bd4 | reduced, recoloured, scaled |
 | assets/toys/pinata.glb | Mexican Piñata | karydegollado | CC BY 4.0 | https://sketchfab.com/3d-models/888a74379ba7474ebf21fb0eb2691640 | reduced, recoloured, scaled |
 | assets/toys/pirate_hat.glb | Pirate Hat | SAXN | CC BY 4.0 | https://sketchfab.com/3d-models/736b2868ac8247d5ab0b1604de2632ef | reduced, recoloured, scaled |
-| assets/toys/plunger.glb | Toilet Plunger | sebastiantirado | CC BY 4.0 | https://sketchfab.com/3d-models/af89428e290246bd98c286d359fe432e | reduced, recoloured, scaled |
-| assets/toys/pool_noodle.glb | Pool Noodle Soup | Duznot | CC BY 4.0 | https://sketchfab.com/3d-models/bf8e8c4e99b14d2d9998930d4ea202aa | reduced, recoloured, scaled |
 | assets/toys/popup_book.glb | Book | barism09 | CC BY 4.0 | https://sketchfab.com/3d-models/adde1e2669d14286843bc9f1cff9ae45 | reduced, recoloured, scaled |
 | assets/toys/propeller_cap.glb | propeller cap | noitamina_ | CC BY 4.0 | https://sketchfab.com/3d-models/39bf95ca02654177bcb82d2c63e27f7e | reduced, recoloured, scaled |
 | assets/toys/puffer_jacket.glb | low poly Leather Jacket | redwhalesstudio | CC BY 4.0 | https://sketchfab.com/3d-models/07fe263e3d2244afb24444bc588ee886 | reduced, recoloured, scaled |
@@ -96,15 +83,12 @@ Made with Godot Engine (MIT licence, https://godotengine.org). The list below na
 | assets/toys/round_glasses.glb | Eyeglasses | ethan_garden | CC BY 4.0 | https://sketchfab.com/3d-models/47cda110b8cc4a88a8fee36fcb620f58 | reduced, recoloured, scaled |
 | assets/toys/sad_teddy.glb | teddy bear | jomuraegi | Sketchfab Standard | https://sketchfab.com/3d-models/02f26c19885146188a71c22a60f78621 | reduced, recoloured, scaled |
 | assets/toys/skateboard.glb | Stylized Skateboard | Jiman Productions | CC BY 4.0 | https://sketchfab.com/3d-models/e41eae41fbdb405d9fe97b6e78ac9e6e | reduced, recoloured, scaled |
-| assets/toys/slime_jar.glb | Jar of slime | tamminen | CC BY 4.0 | https://sketchfab.com/3d-models/b3750119a1bd4c808924c1028191c5f4 | reduced, recoloured, scaled |
 | assets/toys/slingshot.glb | Slingshot | human1976 | CC BY 4.0 | https://sketchfab.com/3d-models/4597fac6bc2149dbb3addd10bac98c05 | reduced, recoloured, scaled |
 | assets/toys/snow_globe.glb | Cute Snow Globe~ | Asaku | CC BY 4.0 | https://sketchfab.com/3d-models/a972dfb2ea94430da5bf3771d1413d86 | reduced, recoloured, scaled |
-| assets/toys/sock_puppet.glb | Sock Puppet + Pool Noodle Soup | nathan.noh14, Duznot | CC BY 4.0 | https://sketchfab.com/3d-models/8fddc8ec946d4ad194022e76a50e70cc https://sketchfab.com/3d-models/bf8e8c4e99b14d2d9998930d4ea202aa | parts joined, reduced, recoloured, scaled |
 | assets/toys/spring_glove.glb | Boxing Glove | Just_som | CC BY 4.0 | https://sketchfab.com/3d-models/58b8fd62214043149ec65c2e7436c2d0 | reduced, recoloured, scaled |
 | assets/toys/squeaky_hammer.glb | Toy Hammer | Pedro Perim | CC BY 4.0 | https://sketchfab.com/3d-models/a190e92f53814532bf2ef03ec56bd16a | reduced, recoloured, scaled |
 | assets/toys/star_glasses.glb | PartyResidentsExtraLargeSunglasses Star | ayumi ikeda | CC BY 4.0 | https://sketchfab.com/3d-models/a2442e6b6c874fc28a5b20fe5902db6e | reduced, recoloured, scaled |
 | assets/toys/sticker_pack.glb | Package Low + Golden Star | Bowen154, Frid.blend | CC BY 4.0 | https://sketchfab.com/3d-models/fb44add4533149ab9dc559ec34d1b96c https://sketchfab.com/3d-models/2282fb90eadc44d1b0fcfe5a4123ead9 | parts joined, reduced, recoloured, scaled |
-| assets/toys/stink_sock.glb | Sock | Polutopia | CC BY 4.0 | https://sketchfab.com/3d-models/8171b4b119d1407da0a2286646930f3b | reduced, recoloured, scaled |
 | assets/toys/superhero_cape.glb | Superhero Cape Low Poly Base Mesh Leather Textur + Golden Star | Seanguerrez, Frid.blend | CC BY 4.0 | https://sketchfab.com/3d-models/463db5e1336945a6b64f0eb6bfe3f52d https://sketchfab.com/3d-models/2282fb90eadc44d1b0fcfe5a4123ead9 | parts joined, reduced, recoloured, scaled |
 | assets/toys/swim_goggles.glb | Stylized Swimming Goggles | Funnycom | CC BY 4.0 | https://sketchfab.com/3d-models/d46298b56f1a4b4193ee9787c6212634 | reduced, recoloured, scaled |
 | assets/toys/teddy_giant.glb | Sugar Teddy Bear | Suvalien | CC BY 4.0 | https://sketchfab.com/3d-models/8fbc11e8876d4ac7b22190c07e96726b | reduced, recoloured, scaled |
@@ -116,7 +100,6 @@ Made with Godot Engine (MIT licence, https://godotengine.org). The list below na
 | assets/toys/tricycle.glb | Low poly kids tricycle | assetfactory | Sketchfab Standard | https://sketchfab.com/3d-models/158d45e79a9b449fbff24ddb7b36446d | reduced, recoloured, scaled |
 | assets/toys/trophy.glb | Trophy + Golden Star | Urielgc, Frid.blend | CC BY 4.0 | https://sketchfab.com/3d-models/cafed175700143669f1786dd04d84b6b https://sketchfab.com/3d-models/2282fb90eadc44d1b0fcfe5a4123ead9 | parts joined, reduced, recoloured, scaled |
 | assets/toys/tv_remote.glb | Soviet TV Remote Control – Low Poly Game Asset | My Name Is This | CC BY 4.0 | https://sketchfab.com/3d-models/38b294c8197e4793850e1abf9013b5dd | reduced, recoloured, scaled |
-| assets/toys/umbrella.glb | umbrella | mugislan | CC BY 4.0 | https://sketchfab.com/3d-models/1fe6b21b449140398d7b1d9eb75f0182 | reduced, recoloured, scaled |
 | assets/toys/viking_helmet.glb | Casual Viking Character+auto armatures | Kelni | CC BY 4.0 | https://sketchfab.com/3d-models/dc38e809a9b3441f857ff47e853346a1 | reduced, recoloured, scaled |
 | assets/toys/water_balloon.glb | Water balloon | Manuagc | CC BY 4.0 | https://sketchfab.com/3d-models/77d95c70624a4ed8b35a06ba63175427 | reduced, recoloured, scaled |
 | assets/toys/water_blaster.glb | Modular Toy Water Gun 06 Preview | LucineStudio | CC BY 4.0 | https://sketchfab.com/3d-models/e1cc98c1176044a9919050b6a951f566 | reduced, recoloured, scaled |
@@ -486,10 +469,6 @@ Made with Godot Engine (MIT licence, https://godotengine.org). The list below na
 | amb/indoor.ogg | playground indoor kids 130401 00 | klankbeeld | CC BY 4.0 | https://freesound.org/people/klankbeeld/sounds/182739/ |  |
 | amb/kitchen.ogg | Residential kitchen roomtone, refrigerator fridge hum | SpliceSound | CC0 | https://freesound.org/people/SpliceSound/sounds/338115/ |  |
 | amb/outdoor.ogg | Ambience - European city park - morning - birds - light wind | ValentinPetiteau | CC0 | https://freesound.org/people/ValentinPetiteau/sounds/563547/ |  |
-| eat/bandage_1.ogg | Tape Bandages Rip | SecureSubset | CC0 | https://freesound.org/people/SecureSubset/sounds/800275/ |  |
-| eat/bandage_2.ogg | Duct Tape 1 | _natiKatz | CC0 | https://freesound.org/people/_natiKatz/sounds/223375/ |  |
-| eat/lick_1.ogg | comic lick | ManuelGraf | CC BY 4.0 | https://freesound.org/people/ManuelGraf/sounds/176798/ |  |
-| eat/lick_2.ogg | Lick | velvetine_01 | CC0 | https://freesound.org/people/velvetine_01/sounds/456852/ |  |
 | eat/munch_1.ogg | Crunchy cookie eating | Morgan169 | CC0 | https://freesound.org/people/Morgan169/sounds/362024/ |  |
 | eat/munch_2.ogg | Biting Corn Chip, Chewing 05 | HECKFRICKER | CC0 | https://freesound.org/people/HECKFRICKER/sounds/753316/ |  |
 | eat/munch_3.ogg | Eating a Toastie | squashy555 | CC0 | https://freesound.org/people/squashy555/sounds/235905/ |  |
@@ -528,11 +507,6 @@ Made with Godot Engine (MIT licence, https://godotengine.org). The list below na
 | hit/padding_pop_4.ogg | cccrack | Reitanna | CC0 | https://freesound.org/people/Reitanna/sounds/217760/ |  |
 | hit/padding_pop_5.ogg | popping | CoolGuy198 | CC0 | https://freesound.org/people/CoolGuy198/sounds/813195/ |  |
 | hit/padding_pop_6.ogg | mutliple bubbles bursting | florianreichelt | CC0 | https://freesound.org/people/florianreichelt/sounds/683100/ |  |
-| hit/plunger_pop_1.ogg | Plunger Pop | praxis_bard | CC0 | https://freesound.org/people/praxis_bard/sounds/380324/ |  |
-| hit/plunger_pop_2.ogg | Blop sound | helloIJustWantSomeSounds | CC0 | https://freesound.org/people/helloIJustWantSomeSounds/sounds/609207/ |  |
-| hit/plunger_pop_3.ogg | Plunger 5 | deleted_user_2104797 | CC0 | https://freesound.org/people/deleted_user_2104797/sounds/164683/ |  |
-| hit/plunger_stick_1.ogg | POP | jjhouse4 | CC BY 4.0 | https://freesound.org/people/jjhouse4/sounds/197990/ |  |
-| hit/plunger_stick_2.ogg | Pop | tmokonen | CC BY 4.0 | https://freesound.org/people/tmokonen/sounds/102740/ |  |
 | hit/punch_1.ogg | CartoonPunch | nicholasdaryl | CC0 | https://freesound.org/people/nicholasdaryl/sounds/563356/ |  |
 | hit/punch_2.ogg | Cartoon Punch 06 | RSilveira_88 | CC BY 4.0 | https://freesound.org/people/RSilveira_88/sounds/216201/ |  |
 | hit/punch_3.ogg | FistHit | NightDrawr | CC0 | https://freesound.org/people/NightDrawr/sounds/817287/ |  |
@@ -736,9 +710,6 @@ Made with Godot Engine (MIT licence, https://godotengine.org). The list below na
 | shoot/dart_hit_3.ogg | Dart Thud 2 | CosmicEmbers | CC BY 3.0 | https://freesound.org/people/CosmicEmbers/sounds/387480/ |  |
 | shoot/empty_1.ogg | Menu Click - Dry | Soughtaftersounds | CC BY 3.0 | https://freesound.org/people/Soughtaftersounds/sounds/145443/ |  |
 | shoot/empty_2.ogg | app click | gflower | CC0 | https://freesound.org/people/gflower/sounds/235910/ |  |
-| shoot/glue_1.ogg | squirting bottle | Thoryn | CC BY 4.0 | https://freesound.org/people/Thoryn/sounds/445820/ |  |
-| shoot/glue_2.ogg | squirt botlle | jchiledred | CC BY 4.0 | https://freesound.org/people/jchiledred/sounds/445839/ |  |
-| shoot/glue_3.ogg | Bottle Squirt | jimbo555 | CC0 | https://freesound.org/people/jimbo555/sounds/630484/ |  |
 | shoot/gulp_1.ogg | Gulp - Hard Swallow | magnuswaker | CC0 | https://freesound.org/people/magnuswaker/sounds/531755/ |  |
 | shoot/gulp_2.ogg | Swallow Gulp Sound | haus.the.child | CC0 | https://freesound.org/people/haus.the.child/sounds/829847/ |  |
 | shoot/marble_hit_1.ogg | marble drop | D.S.G. | CC0 | https://freesound.org/people/D.S.G./sounds/240313/ |  |
@@ -883,12 +854,7 @@ Made with Godot Engine (MIT licence, https://godotengine.org). The list below na
 | trick/cloth_3.ogg | wings | amberbeata | CC0 | https://freesound.org/people/amberbeata/sounds/837042/ |  |
 | trick/inflate_1.ogg | Hand Pump | Jofae | CC0 | https://freesound.org/people/Jofae/sounds/361771/ |  |
 | trick/inflate_2.ogg | 9 inch inflate | tix99 | CC0 | https://freesound.org/people/tix99/sounds/732685/ |  |
-| trick/jack_pop_1.ogg | TOYMisc-Samsung Galaxy Smartphone, CU Jack In The Box, Pop Open Nicholas Judy TDC | designerschoice | CC BY 4.0 | https://freesound.org/people/designerschoice/sounds/811042/ |  |
-| trick/jack_pop_2.ogg | Cartoon Comedy Boing Spring Pop (88.2kHz 24-bit SFX) | CHAKRACOMPOSER | CC BY 4.0 | https://freesound.org/people/CHAKRACOMPOSER/sounds/883242/ |  |
-| trick/jack_tune_1.ogg | Pop Goes The Weasel Music Box | cgrote | CC BY 4.0 | https://freesound.org/people/cgrote/sounds/151320/ |  |
 | trick/rc_loop.ogg | TOYMech-Blue Snowball Microphone, CU Car, RC, Motor Nicholas Judy TDC | designerschoice | CC BY 4.0 | https://freesound.org/people/designerschoice/sounds/818585/ |  |
-| trick/umbrella_1.ogg | Umbrella Open Sound | Kodack | CC0 | https://freesound.org/people/Kodack/sounds/256481/ |  |
-| trick/umbrella_2.ogg | umbrella open | ekfink | CC0 | https://freesound.org/people/ekfink/sounds/235494/ |  |
 | ui/back_1.ogg | UI Back Button Sound Effect - Soft Menu Navigation Click | TommasoMotteran | CC BY 4.0 | https://freesound.org/people/TommasoMotteran/sounds/884995/ |  |
 | ui/back_2.ogg | UI Click Wooden | Qvantor | CC0 | https://freesound.org/people/Qvantor/sounds/878238/ |  |
 | ui/click_1.ogg | Click Pop - two part | GameAudio | CC0 | https://freesound.org/people/GameAudio/sounds/220208/ |  |
